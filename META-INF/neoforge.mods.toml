@@ -1,0 +1,10 @@
+modLoader = 'lowcodefml'
+loaderVersion = '[1,)'
+license = 'LicenseRef-All-Rights-Reserved'
+showAsResourcePack = false
+mods = [{ modId = 'tutorialstructures', version = '1.1.0', displayName = 'Tutorial Structures', description = 'Learn about Minecraft using Structures!', logoFile = 'tutorialstructures.png', authors = 'AwanderingMuslim', credits = '', displayURL = 'https://modrinth.com/mod/tutorial-structures' },
+]
+
+
+
+
